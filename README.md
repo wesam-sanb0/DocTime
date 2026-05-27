@@ -4,7 +4,7 @@ DocTime is a Python Tkinter desktop project for medical appointment booking demo
 
 This project was developed as a university group project.
 
-## What DocTime Sample Does
+## What DocTime Does
 
 - Patient form: collect full name, age, ID number, and phone number.
 - Age verification: flags users under 18 to attend with a guardian.
