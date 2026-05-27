@@ -1,4 +1,4 @@
-# DocTime Sample
+# DocTime
 
 DocTime is a Python Tkinter desktop project for medical appointment booking demonstration. It provides a guided flow for entering patient details, checking basic symptoms, selecting a doctor and appointment date, choosing payment method, and confirming the booking.
 
